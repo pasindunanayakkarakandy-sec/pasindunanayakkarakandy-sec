@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**pasindunanayakkarakandy-sec/pasindunanayakkarakandy-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Pasindu!
 
-Here are some ideas to get you started:
+### 🔐 Cyber Security Student | Aspiring Ethical Hacker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Cyber Security student passionate about learning how digital systems work, identifying security vulnerabilities, and understanding how to protect systems from cyber threats.
+
+## 🎯 My Career Goals
+- Become an Ethical Hacker
+- Learn Penetration Testing
+- Develop practical cybersecurity skills
+- Explore Web Application Security
+
+## 🛠️ Currently Learning
+
+- 🌐 Networking Fundamentals
+- 🐧 Linux & Command Line
+- 🔍 Nmap
+- 🛡️ Web Application Security
+- 💻 Python Basics
+
+## 📚 Learning Platforms
+
+- Cisco Networking Academy
+- IBM SkillsBuild
+- TryHackMe
+- PortSwigger Web Security Academy
+- OverTheWire
+
+## 🏆 Certifications
+
+Currently working towards my first cybersecurity credentials.
+
+## 🧪 Practical Projects
+
+My cybersecurity labs, learning notes and projects will be published here as I progress.
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/pasindunanayakkarakandy-sec
+
+---
+
+*"Learn. Practice. Secure." 🔐
